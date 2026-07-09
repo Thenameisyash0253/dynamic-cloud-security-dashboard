@@ -3,6 +3,9 @@
 A modern and responsive cloud security dashboard application built using React.js.  
 This project provides authentication, dynamic widgets, user profile management, and interactive dashboard features.
 
+##  Live Demo
+
+https://dynamic-cloud-security-dashboard.vercel.app/
 
 ##  Features
 
